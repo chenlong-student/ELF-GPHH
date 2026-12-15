@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+
+# run outputs and data never belong in this code-only repo
+results*.json
+results*.jsonl
+*_stats.json
+e10_manifest.json
+ELF_validation/benchmarks/
+data/
+*.pdf
+*.png
